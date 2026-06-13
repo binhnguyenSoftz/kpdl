@@ -1,0 +1,9 @@
+# Python 3.10+ is required to run this project.
+# Install all dependencies with: pip install -r requirements.txt
+
+tensorflow>=2.12
+numpy>=1.23
+matplotlib>=3.7
+seaborn>=0.12
+scikit-learn>=1.2
+tabulate>=0.9
